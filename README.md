@@ -4,6 +4,8 @@
 
 **ChecksumMatch** is a simple portable Windows 10/11 app that verifies file checksums. One `ChecksumMatch.exe` — no installation, no extra privileges, and no data sent over the internet.
 
+![ChecksumMatch main window](docs/screenshots/main-window.png)
+
 ## Features
 
 - Computes **MD5, SHA-1, SHA-256, and SHA-512** in a single pass over a file.
