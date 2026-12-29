@@ -1,0 +1,78 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="WindowBackgroundBrush" Color="#0B111E" />
+    <SolidColorBrush x:Key="WindowBorderBrush" Color="#1E2A3F" />
+    <SolidColorBrush x:Key="TitleBarTextBrush" Color="#7F93AD" />
+    <SolidColorBrush x:Key="TitleBarIconBrush" Color="#94A3B8" />
+    <SolidColorBrush x:Key="TitleBarHoverBrush" Color="#F1F5F9" />
+    <SolidColorBrush x:Key="TitleBarHoverForegroundBrush" Color="#F8FAFC" />
+    <SolidColorBrush x:Key="PrimaryTextBrush" Color="#F1F5F9" />
+    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#A7B7CB" />
+
+    <SolidColorBrush x:Key="SecondaryButtonBackgroundBrush" Color="#1A263B" />
+    <SolidColorBrush x:Key="SecondaryButtonBorderBrush" Color="#2C3D57" />
+    <SolidColorBrush x:Key="SecondaryButtonForegroundBrush" Color="#E2E8F0" />
+
+    <SolidColorBrush x:Key="CardBackgroundBrush" Color="#131C2D" />
+    <SolidColorBrush x:Key="CardBorderBrush" Color="#243249" />
+
+    <SolidColorBrush x:Key="InfoTileForegroundBrush" Color="#60A5FA" />
+
+
+    <SolidColorBrush x:Key="SegmentContainerBrush" Color="#172235" />
+    <SolidColorBrush x:Key="SegmentSelectedBrush" Color="#24344D" />
+    <SolidColorBrush x:Key="SegmentForegroundBrush" Color="#90A3BC" />
+    <SolidColorBrush x:Key="SegmentSelectedForegroundBrush" Color="#F1F5F9" />
+
+
+    <SolidColorBrush x:Key="CheckBoxBackgroundBrush" Color="#0F1828" />
+    <SolidColorBrush x:Key="CheckBoxBorderBrush" Color="#445A78" />
+
+    <SolidColorBrush x:Key="SubtleTileBackgroundBrush" Color="#0F1A2B" />
+    <SolidColorBrush x:Key="AlgorithmTextBrush" Color="#93C5FD" />
+
+
+
+
+    <SolidColorBrush x:Key="ScrollThumbBrush" Color="#2F4059" />
+    <SolidColorBrush x:Key="ScrollThumbHoverBrush" Color="#425773" />
+    <SolidColorBrush x:Key="ScrollThumbDragBrush" Color="#57708F" />
+
+    <SolidColorBrush x:Key="TertiaryTextBrush" Color="#72859D" />
+    <SolidColorBrush x:Key="FileTileBackgroundBrush" Color="#162A47" />
+    <SolidColorBrush x:Key="FileIconBrush" Color="#60A5FA" />
+    <SolidColorBrush x:Key="FileIconAccentBrush" Color="#93C5FD" />
+    <SolidColorBrush x:Key="StatusNeutralCircleBrush" Color="#162A47" />
+    <SolidColorBrush x:Key="StatusNeutralGlyphBrush" Color="#60A5FA" />
+    <SolidColorBrush x:Key="StatusComputingCircleBrush" Color="#17305A" />
+    <SolidColorBrush x:Key="StatusComputingGlyphBrush" Color="#60A5FA" />
+    <SolidColorBrush x:Key="StatusSuccessCircleBrush" Color="#0F3A32" />
+    <SolidColorBrush x:Key="StatusSuccessGlyphBrush" Color="#34D399" />
+    <SolidColorBrush x:Key="StatusDangerCircleBrush" Color="#3F1D27" />
+    <SolidColorBrush x:Key="StatusDangerGlyphBrush" Color="#F87171" />
+    <SolidColorBrush x:Key="StatusWarningCircleBrush" Color="#3D2E16" />
+    <SolidColorBrush x:Key="StatusWarningGlyphBrush" Color="#FBBF24" />
+    <SolidColorBrush x:Key="InputBackgroundBrush" Color="#0F1828" />
+    <SolidColorBrush x:Key="InputBorderBrush" Color="#2C3D57" />
+    <SolidColorBrush x:Key="InputFocusBorderBrush" Color="#60A5FA" />
+    <SolidColorBrush x:Key="InputPlaceholderBrush" Color="#6F839C" />
+    <SolidColorBrush x:Key="AlgorithmBadgeBackgroundBrush" Color="#17305A" />
+    <SolidColorBrush x:Key="AlgorithmBadgeForegroundBrush" Color="#93C5FD" />
+    <SolidColorBrush x:Key="ProgressTrackBrush" Color="#243249" />
+    <SolidColorBrush x:Key="HintBackgroundBrush" Color="#0F1828" />
+    <SolidColorBrush x:Key="HintBorderBrush" Color="#243249" />
+    <SolidColorBrush x:Key="DropOverlayBackgroundBrush" Color="#F20B1322" />
+    <SolidColorBrush x:Key="DropOverlayBorderBrush" Color="#60A5FA" />
+    <SolidColorBrush x:Key="DropOverlayTitleBrush" Color="#DBEAFE" />
+    <SolidColorBrush x:Key="DropOverlaySubtitleBrush" Color="#93C5FD" />
+    <SolidColorBrush x:Key="DropOverlayIconGlyphBrush" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="DropOverlayIdleBorderBrush" Color="#2E4A6E" />
+    <SolidColorBrush x:Key="DropOverlayHoverBackgroundBrush" Color="#F2122842" />
+    <SolidColorBrush x:Key="DropOverlayDisabledBackgroundBrush" Color="#F21A2232" />
+    <SolidColorBrush x:Key="DropOverlayDisabledBorderBrush" Color="#4B5B72" />
+    <SolidColorBrush x:Key="DropOverlayDisabledIconBackgroundBrush" Color="#2A3648" />
+    <SolidColorBrush x:Key="DropOverlayDisabledIconGlyphBrush" Color="#7C8BA1" />
+    <SolidColorBrush x:Key="DropOverlayDisabledTitleBrush" Color="#94A3B8" />
+    <SolidColorBrush x:Key="DropOverlayDisabledSubtitleBrush" Color="#64748B" />
+    <SolidColorBrush x:Key="TextSelectionBrush" Color="#2563EB" />
+</ResourceDictionary>

@@ -1,0 +1,80 @@
+# ChecksumMatch
+
+**English** | [Русский](README.ru.md)
+
+**ChecksumMatch** is a simple portable Windows 10/11 app that verifies file checksums. One `ChecksumMatch.exe` — no installation, no extra privileges, and no data sent over the internet.
+
+## Features
+
+- Computes **MD5, SHA-1, SHA-256, and SHA-512** in a single pass over a file.
+- Compares the file hash with the value in the **“Hash to compare”** field and shows the result immediately: match or mismatch (with the first difference position).
+- Understands hashes from the clipboard: you can paste just a hash or text with a label — the app finds the hash value and detects the algorithm automatically.
+- Verifies multiple files at once: drag any number of files into the window, and each file gets its own result.
+- Works with checksum files: drop `.md5`, `.sha1`, `.sha256`, `.sha512`, `.txt`, etc. onto the **“Hash to compare”** card — the app finds the matching checksum entry and compares it with the file being verified.
+- Shows the contents of a checksum file and lets you open the file in File Explorer.
+- Adds a **“Verify hash”** item to the Windows Explorer context menu for a single file (no administrator rights required). To verify multiple files, drag them into the app window.
+- Can create a desktop shortcut and a Start menu shortcut.
+- Light, dark, and system themes; Russian and English UI. Settings are saved automatically.
+
+## How to use
+
+1. Run `ChecksumMatch.exe`. No installation is required.
+2. Select a file with the **Select file** button or drag it into the window. MD5, SHA-1, SHA-256, and SHA-512 hashes are computed automatically.
+3. Paste a hash into the **“Hash to compare”** field (`Ctrl+V` or via the context menu) — verification starts automatically.
+4. To verify multiple files, drag them into the window together. If there is a checksum file among them, the app automatically assigns the roles.
+5. Enable the required context menu item and shortcuts on the **Settings** tab. Changes apply immediately and are bound to the current location of `ChecksumMatch.exe`.
+
+Hash types: MD5 (32 characters), SHA-1 (40), SHA-256 (64), SHA-512 (128). Letter case, spaces, and line breaks do not matter.
+
+## Download
+
+Ready-to-use builds are published in the **Releases** section on GitHub:
+
+- `ChecksumMatch.exe` — the application itself;
+- `SHA256SUMS.txt` — checksum of the executable.
+
+The app is not signed with a certificate, so Windows SmartScreen may warn on first launch — this is expected for an open-source project without paid code signing. You can verify the downloaded file in PowerShell:
+
+```powershell
+Get-FileHash .\ChecksumMatch.exe -Algorithm SHA256
+```
+
+Compare the result with `SHA256SUMS.txt` from the release.
+
+## Privacy and security
+
+- The app runs **fully locally**: no network, telemetry, auto-updates, or file uploads.
+- It runs with standard user privileges (`asInvoker`) and does not require UAC.
+- Files being verified are opened read-only and are never modified.
+- The context menu item and shortcuts are created in the current user's profile (`HKCU`).
+- Settings are stored in `%LOCALAPPDATA%\ChecksumMatch\settings.ini`.
+
+See [`docs/SECURITY.md`](docs/SECURITY.md) for the full security model and trust boundaries (Russian version: [`docs/SECURITY.ru.md`](docs/SECURITY.ru.md)).
+
+## Developer documentation
+
+The documentation is the single source of truth for further development (English is the default, Russian versions use the `.ru.md` suffix):
+
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — [Russian](docs/ARCHITECTURE.ru.md) — modules, data flows, invariants, and extension rules.
+- [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) — [Russian](docs/DEVELOPMENT.ru.md) — environment requirements, build, tests, code style, versioning, and releases.
+- [`docs/SECURITY.md`](docs/SECURITY.md) — [Russian](docs/SECURITY.ru.md) — security model, privacy, and release verification.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — [Russian](CONTRIBUTING.ru.md) — issues, pull request rules, and AI use/disclosure policy.
+- [`AGENTS.md`](AGENTS.md) — [Russian](AGENTS.ru.md) — instructions for coding agents.
+- [`CHANGELOG.md`](CHANGELOG.md) — [Russian](CHANGELOG.ru.md) — version history.
+- [`LICENSE`](LICENSE) — MIT license.
+
+Build, tests, and release steps are described in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md). GitHub Actions runs tests and build automatically, and tags like `v1.0.0` create a draft release with the release assets for manual description and publishing.
+
+## Project structure
+
+- `src/ChecksumMatch` — WPF application (UI, verification logic, Explorer integration).
+- `src/Shared` — shared settings, localization, and themes.
+- `tests` — automated tests for hash logic and checksum parsing.
+- `tools/make-icons.ps1` — icon and logo generation.
+- `docs` — developer documentation (Russian and English).
+- `build.ps1` — local build script.
+- `dist` — distributable files (generated by the build).
+
+## License
+
+This project is distributed under the MIT license — see [`LICENSE`](LICENSE).
